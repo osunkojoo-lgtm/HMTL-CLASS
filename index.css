@@ -1,0 +1,25 @@
+body {
+    background-image:url('mide..jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+table, th, td {
+  border: 1px solid black;
+  color:orange;
+}
+
+p {
+    color:black; 
+}
+button  {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10%;
+}
+
+img {
+     border-radius: 90%;
+}

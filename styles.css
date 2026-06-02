@@ -1,0 +1,45 @@
+
+.first { 
+
+    background: yellow;
+    color: black;
+    
+    
+}
+.second {
+    background: red;
+    color: black;
+    
+    
+}
+
+.third {
+    background: green;
+    color: black;
+    
+    
+}
+
+.first, .second, .third, div {
+      width: 100%;
+      display: inline-block;
+}
+
+
+.city {
+  background-color: tomato;
+  color: white;
+  border: 2px solid black;
+  margin: 20px;
+  padding: 20px;
+}
+
+#myHeader {
+  background-color: lightblue;
+  color: black;
+  padding: 110px;
+  text-align: center;
+}
+
+
+
